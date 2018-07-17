@@ -9,8 +9,8 @@ VECTOR_size(Vector:vector)
 # Example
 ```PAWN
 new Vector:vector;
-VECTOR_push_back_str(vector, 10);
-VECTOR_push_back_str(vector, 20);
-VECTOR_push_back_str(vector, 30);
+VECTOR_push_back_val(vector, 10);
+VECTOR_push_back_val(vector, 20);
+VECTOR_push_back_val(vector, 30);
 printf("Size of vector: %d", VECTOR_size(vector));
 ```

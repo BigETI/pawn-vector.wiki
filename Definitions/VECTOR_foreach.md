@@ -8,8 +8,8 @@ VECTOR_foreach(Pointer:value : Vector:vector)
 ```PAWN
 new Vector:vector;
 VECTOR_push_back_val(vector, 1);
-VECTOR_push_back_val(map, 2);
-VECTOR_push_back_val(map, 3);
+VECTOR_push_back_val(vector, 2);
+VECTOR_push_back_val(vector, 3);
 VECTOR_foreach(v : vector)
 {
 	printf("0x%x, %d, \"%d\"", _:v, MEM_get_size(v), MEM_get_val(v));
@@ -21,7 +21,7 @@ new Vector:vector, arr1[10] = { 100, ... }, arr2[20] = { 200, ... }, arr3[30] = 
 VECTOR_push_back_arr(vector, arr1);
 VECTOR_push_back_arr(vector, arr2);
 VECTOR_push_back_arr(vector, arr3);
-MAP_foreach(v : vector)
+VECTOR_foreach(v : vector)
 {
 	v_sz = MEM_get_size(v);
 	m_v_sz = ((v_sz < sizeof value) ? v_sz : sizeof value);

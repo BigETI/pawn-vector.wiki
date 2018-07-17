@@ -13,5 +13,5 @@ new Vector:vector;
 VECTOR_push_back_val(vector, 10);
 VECTOR_push_back_val(vector, 20);
 VECTOR_push_back_val(vector, 30);
-printf("Allocated vector size: %d", VECTOR_alloc_size(vector));
+printf("Allocated size of vector: %d", VECTOR_alloc_size(vector));
 ```
